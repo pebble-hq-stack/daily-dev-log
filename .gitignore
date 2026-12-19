@@ -1,0 +1,7 @@
+# local ignores - pebble-hq-stack
+*.tar.gz
+.env
+*.swo
+.cache/
+.direnv/
+build/
